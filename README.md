@@ -16,7 +16,7 @@ I turn the way a company actually works into software that runs it: internal too
 
 The code belongs to my clients and stays private. The outcomes can be shared.
 
-**CTO at Autorro** (car sales and financing, ~90 people, 15 branches), since 2024
+**CTO at Autorro** (car sales and financing, ~90 people, 15 branches): with the company since 2024, CTO since 2025
 - Technical lead across 12+ production repositories: internal apps, websites and automations.
 - Internal tools: IT ticketing, checklists, a learning platform, dashboards, booking, a voice assistant, call-centre transcription and evaluation, a task manager.
 - Security hardening across repositories: secret scanning, Semgrep and dependency audits in CI, review of Supabase RLS policies, GitHub push protection.
