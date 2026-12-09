@@ -49,4 +49,4 @@ TypeScript · Next.js · React · Supabase / PostgreSQL · Vercel · GitHub Acti
 
 ## Contact
 
-[runsmooth.dev](https://runsmooth.dev) · filip.sidor@gmail.com · Slovak, Czech, English
+[runsmooth.dev](https://runsmooth.dev) · [LinkedIn](https://www.linkedin.com/in/filip-sidor-13a244241/) · filip.sidor@gmail.com · Slovak, Czech, English
